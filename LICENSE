@@ -1,5 +1,5 @@
-MIT with Exclusions License (MIT-X-1.0)
-SPDX-License-Identifier: LicenseRef-MIT-X-1.0
+MIT with Exclusions License (MIT-X-1.1)
+SPDX-License-Identifier: LicenseRef-MIT-X-1.1
 
 Copyright (c) 2026 TommyMaHaoKun
 
@@ -40,11 +40,15 @@ is furnished to do so, subject to the following conditions:
       common control with any of them. Control means more than 50% of
       voting rights or the power to direct management or policies.
 
-      "Excluded Party" means any Covered Company and each of its current
-      officers, directors, employees, contractors, consultants and
-      agents, including when acting privately or outside their duties.
-      Anyone acting on behalf of or at the direction of a Covered
-      Company is also excluded while doing so.
+      "Excluded Party" means any Covered Company and any person while
+      acting on its behalf, following its instructions or using a device
+      or account it issues or manages for personnel, wherever used.
+      Subject to this Section, personnel may use the Work privately
+      on personal devices and accounts for independent purposes.
+
+      Dario Amodei (Anthropic co-founder) and Yu Chengdong (Richard Yu
+      of Huawei) are always Excluded Parties, in every capacity, even
+      after leaving office or employment. No exception applies to them.
 
       "Covered Product" means any device, hardware component, software,
       operating system, model, API, platform, cloud service or automated
@@ -64,12 +68,20 @@ is furnished to do so, subject to the following conditions:
       of training or data retention settings. Merely owning or subscribing
       to a Covered Product does not make a consumer an Excluded Party.
 
+      Incidental Infrastructure Exception. Otherwise permitted use
+      remains permitted when a Covered Product merely carries network
+      traffic, including routing, switching, radio transmission and
+      transient buffering. This exception covers home, institutional
+      and carrier networks. It excludes endpoints, hosting, persistent
+      storage, computation on the Work and AI services. It grants no
+      rights to Excluded Parties.
+
   (d) No Pass-Through. No licensee may sublicense, transfer, sell or
       knowingly provide the Work or any derivative work, dataset or
       weights derived from it to an Excluded Party. Mere publication
       in a public repository or on a website does not by itself violate
       this paragraph. All copies and derivatives remain subject to the
-      Excluded Companies List included with the Work.
+      restrictions in this Section as supplied with the Work.
 
   (e) Termination and Severability. Any violation of Section 2
        automatically terminates the breaching party's rights under this
