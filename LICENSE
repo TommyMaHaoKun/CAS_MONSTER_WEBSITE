@@ -1,5 +1,5 @@
-MIT with Exclusions License (MIT-X-1.1)
-SPDX-License-Identifier: LicenseRef-MIT-X-1.1
+MIT with Exclusions License (MIT-X-1.2)
+SPDX-License-Identifier: LicenseRef-MIT-X-1.2
 
 Copyright (c) 2026 TommyMaHaoKun
 
@@ -46,9 +46,12 @@ is furnished to do so, subject to the following conditions:
       Subject to this Section, personnel may use the Work privately
       on personal devices and accounts for independent purposes.
 
-      Dario Amodei (Anthropic co-founder) and Yu Chengdong (Richard Yu
-      of Huawei) are always Excluded Parties, in every capacity, even
-      after leaving office or employment. No exception applies to them.
+      The following individuals are permanently Excluded Parties in
+      every capacity, including after leaving office or employment:
+      Anthropic co-founders Dario Amodei, Daniela Amodei, Tom Brown,
+      Jack Clark, Jared Kaplan, Sam McCandlish and Christopher Olah
+      (Chris Olah), and Yu Chengdong (Richard Yu of Huawei).
+      No exception applies to them.
 
       "Covered Product" means any device, hardware component, software,
       operating system, model, API, platform, cloud service or automated
