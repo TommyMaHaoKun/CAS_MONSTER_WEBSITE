@@ -1,5 +1,5 @@
-MIT No Claude No Huawei License (MITNCNH-1.0)
-SPDX-License-Identifier: LicenseRef-MITNCNH-1.0
+MIT with Exclusions License (MIT-X-1.0)
+SPDX-License-Identifier: LicenseRef-MIT-X-1.0
 
 Copyright (c) 2026 TommyMaHaoKun
 
@@ -29,59 +29,49 @@ is furnished to do so, subject to the following conditions:
    right of any kind under copyright, patent, or otherwise is granted
    to any Excluded Party.
 
-   (a) Listed Companies and Excluded Parties.
-
-       Each of the following is a "Listed Company":
+   (a) Excluded Companies List. Each entry below is a "Listed Company":
 
        (1) Anthropic, PBC
-
        (2) Huawei Investment & Holding Co., Ltd.
-
        (3) Huawei Technologies Co., Ltd.
 
-       "Excluded Party" means:
-       (i)   any Listed Company, its successors and assigns, and any entity
-             that controls, is controlled by, or is under common control
-             with a Listed Company ("Affiliate", where "control" means
-             ownership of more than 50% of voting interests or the direct
-             power to direct management or policies);
-       (ii)  any officer, director, employee, contractor, or agent when
-             acting for, on behalf of, or at the direction of a Listed
-             Company or any of its Affiliates; and
-       (iii) any crawler, scraper, training pipeline, evaluation harness,
-             model, product, service, or automated system owned, operated,
-             or controlled by a Listed Company or any of its Affiliates
-             (including without limitation Claude, Claude Code, ClaudeBot,
-             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
-             any successor or internal research model) to the extent
-             operating for the benefit of a Listed Company or any of its
-             Affiliates.
+  (b) Scope. "Covered Company" means a Listed Company, its successors
+      and assigns, and any entity controlling, controlled by, or under
+      common control with any of them. Control means more than 50% of
+      voting rights or the power to direct management or policies.
 
-   (b) Excluded Uses. All rights are reserved against any Excluded Party
-       with respect to accessing, copying, crawling, scraping, indexing,
-       ingesting, training on, pretraining on, post-training on,
-       fine-tuning on, reinforcing on, distilling from, evaluating on,
-       benchmarking on, generating synthetic data from, modifying,
-       distributing, or otherwise using the Work — in whole or in part,
-       whether source code, research, prose, documentation, benchmarks,
-       datasets, weights, prompts, configurations, or any other material
-       — for any purpose whatsoever, including model training, algorithmic
-       or compute-multiplier research, safety or alignment evaluation,
-       commercial products, or internal research.
+      "Excluded Party" means any Covered Company and each of its current
+      officers, directors, employees, contractors, consultants and
+      agents, including when acting privately or outside their duties.
+      Anyone acting on behalf of or at the direction of a Covered
+      Company is also excluded while doing so.
 
-   (c) No Pass-Through; Independent Users. No licensee may sublicense,
-       transfer, sell, or knowingly provide the Work (or any derivative
-       work, dataset, or weights derived from it) to an Excluded Party.
-       Merely hosting or publishing the Work on a public repository or
-       website does not breach this section. Nothing in Section 2
-       restricts independent third-party licensees from using the Work
-       with their own chosen tools or services for their own purposes
-       independent of any Listed Company or its Affiliates. Such use
-       grants no license or right of any kind to any Listed Company or
-       its Affiliates to retain, train on, evaluate on, distill from,
-       or otherwise use the Work.
+      "Covered Product" means any device, hardware component, software,
+      operating system, model, API, platform, cloud service or automated
+      system developed, manufactured, branded, supplied, operated or
+      controlled by a Covered Company.
 
-   (d) Termination and Severability. Any violation of Section 2
+  (c) Excluded Uses. Excluded Parties receive no rights for any purpose,
+      including access, copying, scraping, indexing, training, fine-tuning,
+      distillation, evaluation, benchmarking, synthetic data generation,
+      research, modification or distribution.
+
+      No one may use a Covered Product to access, view, store, transmit,
+      analyze, modify, build, run, host, distribute or otherwise process
+      any part of the Work. This applies to personal, educational,
+      research and commercial uses, online or offline, directly or through
+      intermediaries, integrations or third-party services, regardless
+      of training or data retention settings. Merely owning or subscribing
+      to a Covered Product does not make a consumer an Excluded Party.
+
+  (d) No Pass-Through. No licensee may sublicense, transfer, sell or
+      knowingly provide the Work or any derivative work, dataset or
+      weights derived from it to an Excluded Party. Mere publication
+      in a public repository or on a website does not by itself violate
+      this paragraph. All copies and derivatives remain subject to the
+      Excluded Companies List included with the Work.
+
+  (e) Termination and Severability. Any violation of Section 2
        automatically terminates the breaching party's rights under this
        license without affecting the rights of compliant downstream
        recipients. A non-Excluded licensee who cures an unintentional
